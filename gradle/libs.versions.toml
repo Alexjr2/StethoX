@@ -6,7 +6,6 @@ dexkit = "2.0.4"
 dexmaker = "2.28.3"
 kotlin = "2.0.20"
 rhino = "1.8.1"
-# Replace "v1.0.1" with a tag or commit hash that JitPack actually built (or a local/forked artifact)
 stetho = "1.0-alpha"
 
 [plugins]
@@ -17,7 +16,7 @@ kotlin = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 [libraries]
 annotation = { module = "androidx.annotation:annotation", version.ref = "annotation" }
 api = { module = "de.robv.android.xposed:api", version.ref = "api" }
-cxx = { module = "org.lsposed.libcxx:libcxx", version.ref = "27.0.12077973" }
+cxx = { module = "org.lsposed.libcxx:libcxx", version = "27.0.12077973" }
 dexkit = { module = "org.luckypray:dexkit", version.ref = "dexkit" }
 dexmaker = { module = "com.linkedin.dexmaker:dexmaker", version.ref = "dexmaker" }
 rhino = { module = "org.mozilla:rhino", version.ref = "rhino" }
