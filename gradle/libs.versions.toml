@@ -7,7 +7,7 @@ dexmaker = "2.28.3"
 kotlin = "2.0.20"
 rhino = "1.8.1"
 stetho = "v1.0.1"
-stethjs = "1.0-alpha"
+stethojs = "1.0-alpha"
 
 [plugins]
 agp-app = { id = "com.android.application", version.ref = "agp" }
