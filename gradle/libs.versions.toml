@@ -5,7 +5,9 @@ api = "82"
 dexkit = "2.0.4"
 dexmaker = "2.28.3"
 kotlin = "2.0.20"
-rhino = "rhino_1_8-SNAPSHOT"
+# Use a concrete tag on JitPack (e.g., "1.8.1" or "1.9.1") instead of a floating -SNAPSHOT string
+rhino = "1.8.1"
+# Confirm the exact JitPack tag/version published for your stetho artifact
 stetho = "v1.0.1"
 
 [plugins]
